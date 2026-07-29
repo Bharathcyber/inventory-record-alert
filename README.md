@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📦 Inventory Reorder Alert System
 
 ## Overview
@@ -180,3 +181,6 @@ If I had more time, I would extend this project by integrating a database such a
 **Bharath M**
 
 B.Sc. Computer Science with Cyber Security
+=======
+# inventory-record-alert
+>>>>>>> 2dcb01db6c411eecc64a4933aa411a1ec905f4c2
