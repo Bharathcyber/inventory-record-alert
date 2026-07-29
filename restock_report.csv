@@ -1,0 +1,10 @@
+Item,Current Quantity,Threshold,Priority,Suggested Reorder
+Laptop,8,15,Low,22
+Keyboard,10,20,Low,30
+Monitor,2,10,Critical,18
+Headset,5,20,Critical,35
+Printer,12,20,Low,28
+SSD,4,15,Low,26
+RAM 16GB,18,25,Low,32
+Router,6,10,Low,14
+Webcam,14,20,Low,26

@@ -1,0 +1,20 @@
+Subject: Daily Inventory Restock Alert
+
+Dear Warehouse Manager,
+
+The following items require restocking:
+
+- Laptop (Low) | Current Stock: 8 | Suggested Reorder: 22
+- Keyboard (Low) | Current Stock: 10 | Suggested Reorder: 30
+- Monitor (Critical) | Current Stock: 2 | Suggested Reorder: 18
+- Headset (Critical) | Current Stock: 5 | Suggested Reorder: 35
+- Printer (Low) | Current Stock: 12 | Suggested Reorder: 28
+- SSD (Low) | Current Stock: 4 | Suggested Reorder: 26
+- RAM 16GB (Low) | Current Stock: 18 | Suggested Reorder: 32
+- Router (Low) | Current Stock: 6 | Suggested Reorder: 14
+- Webcam (Low) | Current Stock: 14 | Suggested Reorder: 26
+
+Please arrange replenishment at the earliest.
+
+Regards,
+Inventory Monitoring System

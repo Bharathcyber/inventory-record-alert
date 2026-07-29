@@ -1,0 +1,12 @@
+item_name,current_quantity,reorder_threshold
+Laptop,8,15
+Mouse,50,30
+Keyboard,10,20
+Monitor,2,10
+USB Cable,100,40
+Headset,5,20
+Printer,12,20
+SSD,4,15
+RAM 16GB,18,25
+Router,6,10
+Webcam,14,20
